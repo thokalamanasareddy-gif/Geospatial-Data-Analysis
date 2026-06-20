@@ -1,0 +1,25 @@
+GEOSPATIAL DATA ANALYSIS REPORT
+
+Objective:
+Identify optimal locations for business expansion.
+
+Tools Used:
+Python
+Pandas
+Matplotlib
+Folium
+Scikit-Learn
+
+Methods:
+1. Sales Analysis
+2. Mapping
+3. Heatmap Analysis
+4. K-Means Clustering
+
+Results:
+- High demand areas identified.
+- Business hotspots detected.
+- Expansion zones recommended.
+
+Conclusion:
+New stores should be opened in high-demand regions with strong customer presence.
